@@ -1,0 +1,57 @@
+/* element selector */
+
+h1{
+    color: rgb(90, 206, 90);
+}
+
+p{
+    color: green;
+}
+
+button{
+    color: orange;
+    background-color: rgb(179, 255, 0);
+}
+
+body{
+    /* background-color:rgb(195, 177, 41) ; */
+    background-color: rgb(255,0,0); /* for red color*/
+    background-color: rgb(0,255,0);/*for green*/
+    background-color: rgb(0,0,255); /*for blue*/
+    background-color: rgb(255,255,255); /*for white*/
+    background-color: rgb(0,0,0); /*for black*/
+
+    /* color system */
+    background-color: #ffff00;
+    background-color: #ff04fc;
+}
+
+
+/* universal selectore */
+
+*{
+    color: blue;
+    background-color: black;
+}
+
+/* id  selector */
+#headingOne{
+    color:aquamarine
+}
+#headingTwo{
+    color:green;
+    background-color:  rgb(11, 3, 18); 
+}
+#headingThree{
+    color:orangered;
+
+}
+#headingFour{
+    color: orange;
+}
+
+/* class selector */
+
+.jak{
+    color: greenyellow;
+}

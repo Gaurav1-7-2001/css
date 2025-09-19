@@ -1,0 +1,57 @@
+/* text align has three value : left ,right,centre */
+
+p{
+    text-align: center;
+    color: orangered;
+    background-color: black;
+    font-weight: bolder;
+    font-family:'Times New Roman', Times, serif
+}
+
+/* text decoration has three value : underline ,overline,line-through,none */
+h1{
+    
+    color: green;
+  font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    text-decoration: red solid underline; /* double,dotted,solid,wavy*/
+}
+
+a{
+    text-decoration: none;
+}
+
+#heading1{
+    color: green;
+    background-color: orange;
+    text-align: center;
+    
+}
+
+
+#heading2{
+    color: red;
+    background-color: orange;
+    text-align: center;
+    text-decoration: red wavy underline;
+}
+
+#heading3{
+    color: red;
+    background-color: orange;
+    text-align: center;
+    text-decoration: green dotted underline;
+    font-weight: lighter; /* lighter,bold,bolder*/
+}
+
+
+.myclass{
+    color: blue;
+    background-color: green;
+    text-align: center;
+    text-decoration: red solid overline;
+    font-family: cursive
+}
+
+
+

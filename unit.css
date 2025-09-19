@@ -1,0 +1,44 @@
+/* unit */
+#one{
+    font-size: 50px;
+    
+}
+
+#two{
+    font-size: 9 0px;
+    
+}
+#three{
+    font-size: 20px;
+    
+}
+
+h1{
+    text-align: center;
+    color:red;
+    text-decoration: gray wavy underline;
+}
+
+/* ḷine height */
+
+h2{
+    text-align: center;
+    color: red;
+    line-height: 20px;
+    text-decoration: orange dotted Underline ;
+}
+
+#four{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 50px;
+}
+
+#five{
+
+    font-family: cursive;
+    font-size: 15px;
+    line-height: 30px;
+    color: blue;
+    text-transform: uppercase; /* uppercase,lowercase,capitalize*/
+}
